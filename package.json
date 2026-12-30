@@ -1,6 +1,6 @@
 {
   "name": "@email-validation/openai-agents",
-  "version": "1.1.3",
+  "version": "1.1.5",
   "description": "An OpenAI Agents SDK (TypeScript) tool that checks whether an email address can receive mail, with the email-validation.org API.",
   "keywords": [
     "openai-agents",
@@ -13,7 +13,7 @@
     "email-validation",
     "email-verification"
   ],
-  "homepage": "https://email-validation.org/",
+  "homepage": "https://email-validation.org/docs/guides/openai-agents-js/",
   "author": "Email Validation LLC <support@email-validation.org>",
   "license": "MIT",
   "type": "module",
@@ -36,10 +36,13 @@
     "node": ">=24"
   },
   "peerDependencies": {
-    "@openai/agents": ">=0.23.2 <0.24.0"
+    "@openai/agents": ">=0.23.2 <0.26.0"
   },
   "dependencies": {
     "@email-validation/sdk": "^1.1.0"
+  },
+  "overrides": {
+    "tar@<8.1.9": "8.1.9"
   },
   "repository": {
     "type": "git",

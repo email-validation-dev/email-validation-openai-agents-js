@@ -20,7 +20,7 @@ The guide: https://email-validation.org/docs/guides/openai-agents-js/
 npm install @email-validation/openai-agents @openai/agents zod
 ```
 
-`@openai/agents` (0.23.2 or a later 0.23.x) is a peer dependency: your app brings it (and with it `zod` 4, its own peer
+`@openai/agents` (0.23.2 to 0.25.x) is a peer dependency: your app brings it (and with it `zod` 4, its own peer
 dependency; this tool does not use `zod`). npm installs the official JavaScript SDK (`@email-validation/sdk`) with the
 tool. Node.js 24 or later; ESM only, with its TypeScript types.
 
