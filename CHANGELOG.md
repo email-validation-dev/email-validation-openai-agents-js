@@ -3,7 +3,11 @@
 All notable changes to the OpenAI Agents SDK tool. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the package uses [Semantic Versioning](https://semver.org/).
 
-## [1.1.6] - 2026-12-31
+## [1.1.7] - 2026-12-31
+
+- Security fixes. Please update to 1.1.7.
+
+## [1.1.6] - 2026-12-30
 
 - A few types are written on fewer lines. The code is the same: nothing to do if you have 1.1.5.
 
