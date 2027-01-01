@@ -1,6 +1,6 @@
 {
   "name": "@email-validation/openai-agents",
-  "version": "1.1.7",
+  "version": "1.1.8",
   "description": "An OpenAI Agents SDK (TypeScript) tool that checks whether an email address can receive mail, with the email-validation.org API.",
   "keywords": [
     "openai-agents",
