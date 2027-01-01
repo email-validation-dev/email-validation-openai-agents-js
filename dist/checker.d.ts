@@ -14,7 +14,7 @@ import { type ToolErrorResult } from './messages.ts';
 export declare const DEFAULT_CHECK_TIMEOUT = 10;
 /** Seconds the tool waits for the answer by default: a few above the check's own limit. */
 export declare const DEFAULT_TIMEOUT = 15;
-export declare const USER_AGENT = "email-validation-openai-agents-js/1.1.8 (email-validation-js/1.3.1)";
+export declare const USER_AGENT = "email-validation-openai-agents-js/1.1.9 (email-validation-js/1.3.1)";
 /** What the tool needs of a client: `validate`, as the official SDK's `EmailValidation` has it. */
 export interface ValidatingClient {
     validate(email: string, options?: ValidateOptions): Promise<ValidationResult>;
