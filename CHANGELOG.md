@@ -3,6 +3,10 @@
 All notable changes to the OpenAI Agents SDK tool. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the package uses [Semantic Versioning](https://semver.org/).
 
+## [1.1.10] - 2027-01-02
+
+- Security fixes. Please update to 1.1.10.
+
 ## [1.1.9] - 2027-01-01
 
 - An answer about another address than the one that was asked is no result: the check ends with the error
